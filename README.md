@@ -1,1 +1,1 @@
-# GameBoard
+# treasure-hunt
