@@ -1,0 +1,21 @@
+ 
+PL1 moved from  [0][19] to [1][19] after destroying.
+PL2 moved from [9][0] to [8][0].
+PL3 moved from [0][0] to [0][1].
+PL4 moved from [9][19] to [9][18].
+PL1 long jumped from [1][19] to [1][17].
+PL2 moved from [8][0] to [7][0].
+PL3 long jumped from [0][1] to [2][1].
+PL4 long jumped from [9][18] to [9][16].
+PL1 long jumped from [1][17] to [1][15].
+PL2 moved from [7][0] to [7][1].
+PL3 moved from [2][1] to [2][0] after destroying.
+PL4 moved from [9][16] to [9][15].
+PL1 moved from [1][15] to [1][14].
+PL2 moved from [7][1] to [6][1].
+PL3 moved from  [2][0] to [3][0].
+PL4 long jumped from [9][15] to [9][13].
+PL1 moved from [1][14] to [1][13].
+PL2 long jumped from [6][1] to [4][1].
+PL3 moved from [3][0] to [2][0].
+PL4 moved from [9][13] to [9][12].
